@@ -1,0 +1,9 @@
+{
+  "short_name": "Fleurs de Nancy",
+  "name": "Fleurs de Nancy",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#E60023",
+  "background_color": "#ffffff"
+}
